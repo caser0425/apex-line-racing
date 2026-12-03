@@ -1,5 +1,11 @@
 # Apex Line
 
+[![make.fun — best racing game](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/caser0425/apex-line-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/caser0425/apex-line-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+
+An entry to [make.fun's best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
+
 A short grand prix for the desktop browser: six cars, three laps, one quiet
 circuit. Brake early, carry the speed, take the place.
 
